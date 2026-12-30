@@ -1,6 +1,4 @@
 # BeHydratedBot
-I am BeHydrated bot and i'm gonna help you to stay hydrated during the day by reminding you to drink water regularly!
-# water-reminder-bot
 Телеграм-бот, который напоминает пить воду.
 ## Что умеет
 - отвечает на команду /start
